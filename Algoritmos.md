@@ -1,0 +1,7 @@
+Cada clase cuenta con algoritmos que favorecen la funcionalidad de la misma. Tanto bucles, como acciones asignadas a botones dentro de la interfaz web. A continuación se detallan los algoritmos principales implementados en la programación del proyecto.
+
+* Clase _Node:_ en esta clase 
+* Clase _expressionsTree:_ en esta clase
+* Clase _Calcular:_ esta clase es un servlet encargado de implementar las funciones de expressionsTree, recibe tanto el nombre de usuario como la expresión introducida por el usuario en la página principal. Resuelve el enunciado e imprime en pantalla mediante código HTML el resultado y la fecha en la que se realizó. Internamente la clase se encarga de modificar el archivo historial.csv para registrar la expresión calculada, el nombre de usuario, la fecha y el resultado en dicho archivo. Ahora bien, si el usuario no ingresa un nombre, el resultado igual se registra pero con nombre en blanco, por lo que sí se podría acceder a él de igual forma.
+* Clase _historialExpresiones:_ esta clase también es un servlet y se encarga de mostrar en pantalla mediante código HTML el registro de solicitudes hecho por algún usuario. Recibe el nombre del usuario y despliega todos los registros a su nombre. Como se menciona anteriormente, si algún usuario no ingresa nombre podría ver el registro de igual forma, solo que deja la caja de texto en blanco.
+* Clase _datosProgramadores:_ esta clase es un servlet también y se encarga de mostrar los datos de los dos programadores de este proyecto.
